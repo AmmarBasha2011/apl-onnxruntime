@@ -1,0 +1,20 @@
+{
+  "name": "onnxruntime",
+  "package": "onnxruntime",
+  "version": "1.0.0",
+  "title": "مكتبة onnxruntime — تشغيل نماذج ONNX للغة APL",
+  "description": "تشغيل نماذج ONNX. كلمات عربية للغة APL تلف حزمة onnxruntime.",
+  "entry": "onnxruntime_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "onnxruntime"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "onnxruntime"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-onnxruntime"
+}
